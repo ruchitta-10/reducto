@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Reducto: Video Compressor & Converter
+
+
+Reducto is a high-performance, privacy-focused video compression and conversion tool built with **Next.js**, **Electron**, and **FFmpeg**.
+
+## Key Features
+
+- **100% Private**: All processing happens locally on your machine. No data ever leaves your computer.
+- **Quality Presets**: Quickly choose between Original, Balanced, or Small file size profiles.
+- **Advanced Tweaks**:
+    - **Mute Audio**: Strip audio tracks with a single toggle.
+    - **Custom Resizing**: Change width and height while maintaining aspect ratios.
+    - **FPS Control**: Adjust frame rates (24, 30, 60 FPS) to optimize file size.
+    - **Format Conversion**: Convert between MP4, MKV, MOV, AVI, and WEBM.
+- **Drag & Drop**: Effortless file selection with real-time compression progress.
+
+## Tech Stack
+
+- **Frontend**: [Next.js](https://nextjs.org/) (App Router), React 19, Tailwind CSS 4
+- **Backend/Runtime**: [Electron](https://www.electronjs.org/)
+- **Processing Engine**: [FFmpeg](https://ffmpeg.org/) (via [fluent-ffmpeg](https://github.com/fluent-ffmpeg/node-fluent-ffmpeg) and [ffmpeg-static](https://github.com/eugeneware/ffmpeg-static))
+- **Animations**: [Framer Motion](https://motion.dev/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+
+---
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- [Node.js](https://nodejs.org/)
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ruchitta10/reducto.git
+   cd reducto
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+### Development
+
+Run the application in development mode:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run electron:dev
 ```
+This will start the Next.js dev server and launch the Electron application concurrently.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
